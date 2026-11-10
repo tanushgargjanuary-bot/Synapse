@@ -46,3 +46,5 @@ See [PROJECT_STATUS.md](PROJECT_STATUS.md) before making changes.
 This is a private planning repository. Git stores code and documentation. It is not the Synapse personal-data store. Do not commit real conversation exports, attachments, credentials, private databases, or personal knowledge records.
 
 Do not publish this repository or copy its contents to a public repository without explicit owner approval. No licence has been selected.
+
+<!-- CodeRabbit review trigger -->
